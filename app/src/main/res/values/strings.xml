@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spendo</string>
+    <string name="intro_title">Read a payment screenshot</string>
+    <string name="intro_body">Open a screenshot in your gallery or UPI app. Tap Share, then choose Spendo to see the text here.</string>
+    <string name="reading">Reading your screenshot…</string>
+    <string name="result_title">Recognized text</string>
+    <string name="empty_title">No text found</string>
+    <string name="empty_body">Try sharing a clearer screenshot with larger, readable text.</string>
+    <string name="error_title">Couldn’t read this image</string>
+    <string name="error_body">Open the image in your gallery and share it again. Choose one image at a time.</string>
+    <string name="privacy">Read on this device. No image is saved.</string>
+</resources>
